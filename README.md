@@ -25,6 +25,8 @@ Each tutorial folder will contain all necessary files, examples, and documentati
 
 Browse the `tutorials/` directory to find tutorials that match your interests. Each tutorial will include its own README with specific instructions and requirements.
 
+- [Review low-confidence invoice fields with n8n and Label Studio](tutorials/n8n-label-studio-review-demo/) — Route invoice fields to human reviewers and merge their corrections back into the n8n workflow.
+
 ## Contributing
 
 Contributions are welcome! If you have ideas for new tutorials or improvements to existing ones, please feel free to open an issue or submit a pull request.
